@@ -529,3 +529,9 @@ h1 span {
     animation-iteration-count: 1 !important;
   }
 }
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 50%;
+}
