@@ -3,108 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hola Mundo | IsaPUFF.es</title>
+    <meta name="theme-color" content="#f7e9e1">
+    <title>Isa Puff | Contacto</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
- <header><a href="https://www.instagram.com/_isaa.puff_/" target="_blank">Instagram</a>  ♡ <a href="https://github.com/ialegriab-lang" target="_blank">GitHub</a>♡ <a href="https://mx.pinterest.com/isabellaalegre031098/" target="_blank">Pinterest</a></header>
-    <main><p>
-    <h1>IsaPUFF by Isabella Alegre Buendía</h1>
+    <main class="page-shell">
+        <header class="topbar">
+            <a class="wordmark" href="#inicio" aria-label="Isa Puff, inicio">IP<span>.</span></a>
+            <div class="topbar-actions">
+                <button class="utility-button" id="palette-btn" type="button" aria-label="Cambiar paleta de color">
+                    <span class="palette-swatch" aria-hidden="true"></span>
+                    <span id="palette-name" aria-live="polite" aria-atomic="true">Rosa suave</span>
+                </button>
+                <button class="utility-button theme-button" id="toggle-theme-btn" type="button" aria-pressed="false">
+                    <span class="theme-icon" aria-hidden="true">◐</span>
+                    <span id="theme-label">Modo oscuro</span>
+                </button>
+            </div>
+        </header>
 
-<i>✧⁠\⁠(⁠>⁠o⁠<⁠)⁠ﾉ⁠✧ Creativa en proceso, a punto de estallar… PUFF ✧⁠\⁠(⁠>⁠o⁠<⁠)⁠ﾉ⁠✧</i>
-   <p></b></p> 
-    <p></p>
-    <p>isaPUFF es una artista apasionada en la ilustración vectorial, digital y tradicional.
-    Le gustá escribir y dibujar su propio proyecto de novela gráfica. 
-    <br>Busca dar un giro tierno, explosivo y un tanto caótico a sus trabajos y mundos.</br> </p>
-</main>
+        <section class="contact-card" id="inicio" aria-labelledby="page-title">
+            <div class="card-orbit orbit-one" aria-hidden="true"></div>
+            <div class="card-orbit orbit-two" aria-hidden="true"></div>
 
-<footer>
-    <p>Si lees este mensaje, isaPUFF te desea un Alegre Buendía. ;)</p>
-</footer>
+            <div class="card-content">
+                <div class="intro">
+                    <div class="avatar" role="img" aria-label="Un ojo ilustrado que sigue el cursor">
+                        <svg class="eye-illustration" viewBox="0 0 120 80" aria-hidden="true">
+                            <defs>
+                                <clipPath id="eye-clip">
+                                    <path d="M8 40 Q60 -2 112 40 Q60 82 8 40Z"></path>
+                                </clipPath>
+                            </defs>
+                            <path class="eye-white" d="M8 40 Q60 -2 112 40 Q60 82 8 40Z"></path>
+                            <g clip-path="url(#eye-clip)">
+                                <g class="eye-gaze">
+                                    <circle class="eye-iris" cx="60" cy="40" r="22"></circle>
+                                    <circle class="eye-pupil" cx="60" cy="40" r="11"></circle>
+                                    <circle class="eye-glint" cx="54" cy="33" r="4"></circle>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    <p class="eyebrow"><span class="status-dot"></span> Creativa en proceso</p>
+                    <h1 id="page-title">ISA <span>PUFF</span></h1>
+                    <p class="role">Computación creativa · CENTRO CDMX</p>
+                </div>
+
+                <div class="card-divider" aria-hidden="true"><span></span></div>
+
+                <div class="message">
+                    <p class="quote-mark" aria-hidden="true">“</p>
+                    <p class="tagline">Préstame tus ojos y yo te prestaré los míos.</p>
+                    <p class="bio">
+                        Este es mi mundo; te invito a descubrir lo que hay más allá.
+                        Diseño mundos, interacciones y narrativas entrañables.
+                    </p>
+                </div>
+
+                <nav class="social-links" aria-label="Encuéntrame en línea">
+                    <a class="social-link" href="https://www.instagram.com/_isaa.puff_/" target="_blank" rel="noopener noreferrer">
+                        <span class="link-index">01</span>
+                        <span class="link-name">Instagram</span>
+                        <span class="link-description">Redes sociales</span>
+                        <span class="link-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="social-link" href="https://github.com/ialegriab-lang" target="_blank" rel="noopener noreferrer">
+                        <span class="link-index">02</span>
+                        <span class="link-name">GitHub</span>
+                        <span class="link-description">Repositorios</span>
+                        <span class="link-arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="social-link" href="https://mx.pinterest.com/isabellaalegre031098/" target="_blank" rel="noopener noreferrer">
+                        <span class="link-index">03</span>
+                        <span class="link-name">Pinterest</span>
+                        <span class="link-description">Tablero de ideas</span>
+                        <span class="link-arrow" aria-hidden="true">↗</span>
+                    </a>
+                </nav>
+
+                <details class="more-about">
+                    <summary><span>Un poco más sobre mí</span><span class="details-icon" aria-hidden="true">+</span></summary>
+                    <p>
+                        Me interesan la ilustración, la animación 2D y 3D, los videojuegos
+                        y las experiencias visuales interactivas. Siempre explorando mundos nuevos.
+                    </p>
+                </details>
+            </div>
+
+            <p class="card-note" aria-hidden="true">UN MUNDO EN CONSTRUCCIÓN · CDMX</p>
+        </section>
+
+        <footer class="page-footer">
+            <span>Hecho con curiosidad</span>
+            <span>© ISA PUFF</span>
+        </footer>
+    </main>
+    <script src="js/script.js"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
